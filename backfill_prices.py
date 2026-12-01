@@ -1,5 +1,6 @@
 """Loads past daily closing prices into data/prices.csv (prices only, no percentages).
-Usage:  python backfill_prices.py 30      -> last 30 trading days (default)
+Usage:  python backfill_prices.py 30            -> last 30 trading days (default)
+        python backfill_prices.py 2026-09-29    -> everything since that date
 Safe to re-run: days already stored are kept, only missing days are added.
 The daily job (update_data.py) then calculates 1D / 5D / 1M changes from these prices.
 """
@@ -7,19 +8,21 @@ import json, os, sys, time
 import pandas as pd
 import yfinance as yf
 
-DAYS = int(sys.argv[1]) if len(sys.argv) > 1 else 30
+ARG = sys.argv[1] if len(sys.argv) > 1 else "30"
+START = ARG if "-" in ARG else None          # a date like 2026-09-29 ...
+DAYS = 100000 if START else int(ARG)          # ... or a number of trading days
 cfg = json.load(open("config.json"))
 meta = pd.read_csv(cfg["tickers_file"]).drop_duplicates("ticker")
 tickers = meta["ticker"].str.strip().tolist()
 BATCH, RETRIES = 50, 3
 os.makedirs("data", exist_ok=True)
 # ask Yahoo for enough calendar days to cover the requested trading days
-period = f"{int(DAYS * 1.6) + 10}d"
+period = None if START else f"{int(DAYS * 1.6) + 10}d"
 
 def download_batch(batch):
     for attempt in range(1, RETRIES + 1):
         try:
-            df = yf.download(batch, period=period, auto_adjust=False, group_by="ticker",
+            df = yf.download(batch, **({"start": START} if START else {"period": period}), auto_adjust=False, group_by="ticker",
                              threads=False, progress=False)
             if df is not None and not df.empty:
                 return df
