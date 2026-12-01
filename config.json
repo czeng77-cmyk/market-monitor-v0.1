@@ -3,6 +3,7 @@
   "output_latest": "data/latest.csv",
   "output_prices": "data/prices.csv",
   "big_move_threshold": 0.05,
-  "history_keep_days": 1460,
-  "refresh_recent_days": 10
+  "history_keep_days": 730,
+  "refresh_recent_days": 10,
+  "indicators_start": "2026-09-29"
 }
