@@ -17,6 +17,9 @@ jobs:
         run: python update_caps.py
         continue-on-error: true
       - run: python update_data.py
+      - name: Update indexes and key indicators
+        run: python update_indicators.py
+        continue-on-error: true
       - name: Collect news for top movers
         run: python news_update.py
         continue-on-error: true
