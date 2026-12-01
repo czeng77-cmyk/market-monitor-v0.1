@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01 07:01",
+ "generated_utc": "2026-12-01 09:24",
  "data_date": "2026-12-01",
  "items": [
   {
@@ -20,11 +20,30 @@
    "sector": "Real Estate",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.06911142454160801,
-   "price": 3.79,
+   "chg_1d": 0.07334273624823706,
+   "price": 3.805,
    "tags": [],
    "headlines": [],
    "earnings": "2027-04-01"
+  },
+  {
+   "ticker": "1109.HK",
+   "company": "CHINA RES LAND",
+   "sector": "Real Estate",
+   "side": "gainer",
+   "watchlist": "asia",
+   "chg_1d": 0.04234297812279464,
+   "price": 29.54,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "China Resources Land (SEHK:1109) Stock Still Trades At A Discount As Shares Rose 20%",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/real-estate/articles/china-resources-land-sehk-1109-121247558.html",
+     "time": "2026-11-30 12:12 UTC"
+    }
+   ],
+   "earnings": "2027-03-25"
   },
   {
    "ticker": "2454.TW",
@@ -46,23 +65,16 @@
    "earnings": "2027-02-11"
   },
   {
-   "ticker": "1109.HK",
-   "company": "CHINA RES LAND",
-   "sector": "Real Estate",
+   "ticker": "1038.HK",
+   "company": "CKI HOLDINGS",
+   "sector": "Utilities",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.038108680310515286,
-   "price": 29.42,
+   "chg_1d": 0.03890489913544659,
+   "price": 72.1,
    "tags": [],
-   "headlines": [
-    {
-     "title": "China Resources Land (SEHK:1109) Stock Still Trades At A Discount As Shares Rose 20%",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/real-estate/articles/china-resources-land-sehk-1109-121247558.html",
-     "time": "2026-11-30 12:12 UTC"
-    }
-   ],
-   "earnings": "2027-03-25"
+   "headlines": [],
+   "earnings": "2027-03-17"
   },
   {
    "ticker": "034020.KS",
@@ -89,16 +101,16 @@
    "earnings": "2027-01-27"
   },
   {
-   "ticker": "1038.HK",
-   "company": "CKI HOLDINGS",
-   "sector": "Utilities",
+   "ticker": "2319.HK",
+   "company": "MENGNIU DAIRY",
+   "sector": "Consumer Staples",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.03458213256484144,
-   "price": 71.8,
+   "chg_1d": 0.029547553093259404,
+   "price": 22.3,
    "tags": [],
    "headlines": [],
-   "earnings": "2027-03-17"
+   "earnings": "2027-03-24"
   },
   {
    "ticker": "009150.KS",
@@ -113,28 +125,26 @@
    "earnings": "2027-01-21"
   },
   {
-   "ticker": "3750.HK",
-   "company": "CATL",
-   "sector": "Industrials",
+   "ticker": "0836.HK",
+   "company": "CHINA RES POWER",
+   "sector": "Utilities",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.02493765586034913,
-   "price": 328.8,
-   "tags": [],
-   "headlines": [],
-   "earnings": "2027-03-15"
-  },
-  {
-   "ticker": "2319.HK",
-   "company": "MENGNIU DAIRY",
-   "sector": "Consumer Staples",
-   "side": "gainer",
-   "watchlist": "asia",
-   "chg_1d": 0.02216066481994461,
-   "price": 22.14,
-   "tags": [],
-   "headlines": [],
-   "earnings": "2027-03-24"
+   "chg_1d": 0.025980641874681742,
+   "price": 20.14,
+   "tags": [
+    "Guidance",
+    "Capital return"
+   ],
+   "headlines": [
+    {
+     "title": "China Resources Power Holdings (SEHK:836) Stock Looks Fully Valued On Its Dividend Outlook",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/china-resources-power-holdings-sehk-131329189.html",
+     "time": "2026-11-28 13:13 UTC"
+    }
+   ],
+   "earnings": "2027-03-18"
   },
   {
    "ticker": "6181.HK",
@@ -142,32 +152,11 @@
    "sector": "Consumer Discretionary",
    "side": "loser",
    "watchlist": "asia",
-   "chg_1d": -0.06811594202898552,
-   "price": 257.2,
+   "chg_1d": -0.0644927536231884,
+   "price": 258.2,
    "tags": [],
    "headlines": [],
    "earnings": "2027-03-31"
-  },
-  {
-   "ticker": "3308.HK",
-   "company": "Zhongji Innolight",
-   "sector": "Information Technology",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.062449310624493104,
-   "price": 578.0,
-   "tags": [
-    "AI / semis"
-   ],
-   "headlines": [
-    {
-     "title": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon\u2019s $220b Cloud Spending Plan",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-2-ai-infrastructure-060908880.html",
-     "time": "2026-11-29 06:09 UTC"
-    }
-   ],
-   "earnings": null
   },
   {
    "ticker": "9903.HK",
@@ -175,23 +164,11 @@
    "sector": "Information Technology",
    "side": "loser",
    "watchlist": "asia",
-   "chg_1d": -0.05470085470085473,
-   "price": 55.3,
+   "chg_1d": -0.062393162393162394,
+   "price": 54.85,
    "tags": [],
    "headlines": [],
    "earnings": null
-  },
-  {
-   "ticker": "1347.HK",
-   "company": "HUA HONG GRACE",
-   "sector": "Information Technology",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.053884711779448535,
-   "price": 75.5,
-   "tags": [],
-   "headlines": [],
-   "earnings": "2027-02-11"
   },
   {
    "ticker": "1698.HK",
@@ -199,8 +176,8 @@
    "sector": "Communication Services",
    "side": "loser",
    "watchlist": "asia",
-   "chg_1d": -0.05100095328884657,
-   "price": 39.82,
+   "chg_1d": -0.052907530981887496,
+   "price": 39.74,
    "tags": [
     "Macro / market"
    ],
@@ -215,45 +192,6 @@
    "earnings": null
   },
   {
-   "ticker": "0981.HK",
-   "company": "SMIC",
-   "sector": "Information Technology",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.050269299820466906,
-   "price": 52.9,
-   "tags": [
-    "Analyst call"
-   ],
-   "headlines": [
-    {
-     "title": "Should You Buy Micron Stock Before Dec. 9?",
-     "publisher": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/",
-     "time": "2026-12-01 06:50 UTC"
-    },
-    {
-     "title": "MU, SNDK, SKHY End November In The Red \u2014 But This Analyst Favors SK Hynix As Memory Prices Climb Toward A 2028 Peak",
-     "publisher": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-analyst-favors-sk-hynix-memory-prices-climb-2028-peak/cNP6Rv4R986",
-     "time": "2026-12-01 06:41 UTC"
-    },
-    {
-     "title": "Bitcoin rises above $60k after falling on Anthropic cryptography fears",
-     "publisher": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-above-60k-falling-063103813.html",
-     "time": "2026-12-01 06:31 UTC"
-    },
-    {
-     "title": "Prediction: These 2 Consumer Stocks Will Beat the S&P 500 in 2027. Here's Why I'd Buy Them Now.",
-     "publisher": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/01/prediction-these-2-consumer-stocks-will-beat-the-s-and-p-500-in-2027-here-s-why-i-d-buy-them-now/",
-     "time": "2026-12-01 06:20 UTC"
-    }
-   ],
-   "earnings": "2027-02-11"
-  },
-  {
    "ticker": "0020.HK",
    "company": "SENSETIME - W",
    "sector": "Information Technology",
@@ -266,20 +204,22 @@
    "earnings": "2027-03-23"
   },
   {
-   "ticker": "9880.HK",
-   "company": "UBTech",
+   "ticker": "3308.HK",
+   "company": "Zhongji Innolight",
    "sector": "Information Technology",
    "side": "loser",
    "watchlist": "asia",
-   "chg_1d": -0.04446119065561416,
-   "price": 63.4,
-   "tags": [],
+   "chg_1d": -0.04460665044606649,
+   "price": 589.0,
+   "tags": [
+    "AI / semis"
+   ],
    "headlines": [
     {
-     "title": "Chinese robotics stocks slide as Beijing imposes export controls",
-     "publisher": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-robotics-stocks-slide-beijing-034447451.html",
-     "time": "2026-12-01 03:44 UTC"
+     "title": "Alphabet Stock And 2 AI Infrastructure Picks After Amazon\u2019s $220b Cloud Spending Plan",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-2-ai-infrastructure-060908880.html",
+     "time": "2026-11-29 06:09 UTC"
     }
    ],
    "earnings": null
@@ -295,6 +235,64 @@
    "tags": [],
    "headlines": [],
    "earnings": "2027-02-25"
+  },
+  {
+   "ticker": "0981.HK",
+   "company": "SMIC",
+   "sector": "Information Technology",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.04308797127468589,
+   "price": 53.3,
+   "tags": [
+    "AI / semis"
+   ],
+   "headlines": [
+    {
+     "title": "Stocks Could Soon Get a Whole Lot Cheaper",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/01/stocks-could-soon-get-a-whole-lot-cheaper/",
+     "time": "2026-12-01 09:20 UTC"
+    },
+    {
+     "title": "Should You Buy Oracle Stock Before Dec. 14?",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-oracle-stock-before-dec-14/",
+     "time": "2026-12-01 09:20 UTC"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+     "time": "2026-12-01 09:15 UTC"
+    },
+    {
+     "title": "Prediction: This Is Where Nvidia Stock Will Go From Here",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/01/prediction-this-is-where-nvidia-stock-will-go-from-here/",
+     "time": "2026-12-01 09:15 UTC"
+    }
+   ],
+   "earnings": "2027-02-11"
+  },
+  {
+   "ticker": "9660.HK",
+   "company": "HORIZONROBOT - W",
+   "sector": "Information Technology",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.04248861911987867,
+   "price": 3.155,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "Horizon Robotics (SEHK:9660) Stock Still Trades At A Premium To Sales",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/horizon-robotics-sehk-9660-stock-121204835.html",
+     "time": "2026-11-30 12:12 UTC"
+    }
+   ],
+   "earnings": null
   },
   {
    "ticker": "3690.HK",
@@ -336,6 +334,31 @@
    "earnings": "2027-03-25"
   },
   {
+   "ticker": "1810.HK",
+   "company": "XIAOMI - W",
+   "sector": "Information Technology",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.03967065868263464,
+   "price": 25.66,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "China\u2019s EV Market Is Finally Out of Juice",
+     "publisher": "The Daily Upside",
+     "url": "https://www.thedailyupside.com/industries/electric-vehicles/chinas-ev-market-is-finally-out-of-juice/",
+     "time": "2026-11-30 05:01 UTC"
+    },
+    {
+     "title": "The Phone Company That Started Building Cars",
+     "publisher": "The Hustle",
+     "url": "https://thehustle.videonest.co/videos/2499230/the-phone-company-that-started-building-cars-_uzgW4yRte",
+     "time": "2026-11-29 15:32 UTC"
+    }
+   ],
+   "earnings": "2027-03-23"
+  },
+  {
    "ticker": "BE",
    "company": "Bloom Energy Corporation",
    "sector": "Industrials",
@@ -345,6 +368,18 @@
    "price": 192.42,
    "tags": [],
    "headlines": [
+    {
+     "title": "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next.",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/01/bloom-energy-stock-has-dropped-at-least-10-in-4-of-the-last-5-decembers-history-says-what-came-next/",
+     "time": "2026-12-01 08:34 UTC"
+    },
+    {
+     "title": "Company News for Dec 1, 2026",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-1-2026-080400529.html",
+     "time": "2026-12-01 08:04 UTC"
+    },
     {
      "title": "Bloom Energy (BE) Just Had One of Its Biggest Days Yet",
      "publisher": "Insider Monkey",
@@ -356,18 +391,6 @@
      "publisher": "TheStreet",
      "url": "https://www.thestreet.com/investing/stocks/be-bloom-energy-ubs-says-50-percent-stock-pullback-is-attractive-buying-opportunity",
      "time": "2026-12-01 02:37 UTC"
-    },
-    {
-     "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
-     "publisher": "Insider Monkey",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html",
-     "time": "2026-12-01 02:23 UTC"
-    },
-    {
-     "title": "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: \u2018We Got Conviction\u2019",
-     "publisher": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/bloom-energy-retail-bulls-smell-more-deals-after-space-x-buzz-we-got-conviction/cNPCuFCR98K",
-     "time": "2026-12-01 01:34 UTC"
     }
    ],
    "earnings": "2027-02-04"
@@ -385,6 +408,12 @@
    ],
    "headlines": [
     {
+     "title": "Market Chatter: Update: Amazon Prepares to Sell AI Chips to Outside Customers",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-amazon-prepares-sell-091245252.html",
+     "time": "2026-12-01 09:12 UTC"
+    },
+    {
      "title": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
      "publisher": "Yahoo Finance Video",
      "url": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html",
@@ -401,12 +430,6 @@
      "publisher": "Yahoo Finance Video",
      "url": "https://finance.yahoo.com/video/why-anthropic-can-afford-to-slow-down--even-as-ai-growth-surges-213704392.html",
      "time": "2026-11-30 21:37 UTC"
-    },
-    {
-     "title": "Anthropic and OpenAI both want limits on AI \u2014 here's what that means for investors",
-     "publisher": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/anthropic-and-openai-both-want-limits-on-ai--heres-what-that-means-for-investors-204914458.html",
-     "time": "2026-11-30 20:49 UTC"
     }
    ],
    "earnings": null
@@ -669,33 +692,33 @@
    "chg_1d": 0.07346523130637195,
    "price": 295.16,
    "tags": [
-    "Guidance",
+    "Earnings",
     "AI / semis"
    ],
    "headlines": [
     {
-     "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
-     "publisher": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-chip-demand-035044793.html",
-     "time": "2026-12-01 03:50 UTC"
+     "title": "Most Asian stocks rise as traders build on tech rebound",
+     "publisher": "AFP",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html",
+     "time": "2026-12-01 08:30 UTC"
     },
     {
-     "title": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+     "title": "Stock Market News for Dec 1, 2026",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html",
+     "time": "2026-12-01 07:59 UTC"
+    },
+    {
+     "title": "Warren Buffett\u2019s Successor, Greg Abel, Has 37% of Berkshire Hathaway\u2019s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
      "publisher": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/",
-     "time": "2026-12-01 03:20 UTC"
+     "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-s-successor-greg-abel-has-37-of-berkshire-hathaway-s-usd304-billion-portfolio-invested-in-these-2-artificial-intelligence-ai-stocks/",
+     "time": "2026-12-01 07:38 UTC"
     },
     {
-     "title": "Anthropic\u2019s Quantum Research Raises Long-Term Questions, but Today\u2019s Bitcoin Encryption Remains Secure",
-     "publisher": "Benzinga",
-     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-quantum-research-raises-long-031745776.html",
-     "time": "2026-12-01 03:17 UTC"
-    },
-    {
-     "title": "Seagate (STX) Is Giving Investors Another Reason to Cheer",
-     "publisher": "Insider Monkey",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html",
-     "time": "2026-12-01 02:23 UTC"
+     "title": "OpenAI Beats Anthropic\u2019s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/openai-beats-anthropics-claude-fable-5-2-on-legal-tasks-at-14x-lower-cost-per-semianalysis-google-leads-the-field?ref=yahoofinance&tlnk=yf-261201-53wfcmwq",
+     "time": "2026-12-01 06:54 UTC"
     }
    ],
    "earnings": "2027-02-03"
