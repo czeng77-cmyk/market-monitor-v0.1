@@ -1,0 +1,23 @@
+symbol,name,watchlist,kind,order
+^GSPC,S&P 500,sp500,index,1
+^IXIC,NASDAQ Composite,sp500,index,2
+^SOX,Philadelphia Semiconductor (SOX),sp500,index,3
+^RUT,Russell 2000,sp500,index,4
+^STOXX,STOXX Europe 600 (in place of STOXX 100),sp500,index,5
+2YY=F,US 2-year Treasury yield,sp500,yield,6
+^FVX,US 5-year Treasury yield,sp500,yield,7
+GC=F,Gold (US$/oz),sp500,commodity,8
+BZ=F,Brent crude (US$/bbl),sp500,commodity,9
+BTC-USD,Bitcoin (US$),sp500,crypto,10
+EURUSD=X,EUR/USD,sp500,fx,11
+^N225,Nikkei 225,asia,index,1
+^KS11,KOSPI,asia,index,2
+^TWII,TAIEX,asia,index,3
+^HSI,Hang Seng Index,asia,index,4
+^HSCE,Hang Seng China Enterprises,asia,index,5
+000300.SS,CSI 300,asia,index,6
+^NSEI,Nifty 50,asia,index,7
+JPY=X,USD/JPY,asia,fx,8
+KRW=X,USD/KRW,asia,fx,9
+CNY=X,USD/CNY,asia,fx,10
+INR=X,USD/INR,asia,fx,11
