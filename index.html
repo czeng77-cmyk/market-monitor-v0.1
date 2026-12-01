@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>S&amp;P 500 Daily Market Monitor</title>
@@ -70,6 +70,14 @@ td.heat{font-weight:600}
 .msg{color:var(--muted);padding:24px;text-align:center}
 .hidden{display:none}
 svg text{fill:var(--muted);font-size:11px}
+.mkt{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:10px}
+.mi{border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+.mi .nm{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mi .lv{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.mi .lv b{font-size:17px}
+.mi .lv span{font-weight:650;font-size:13px}
+.mi .per{display:flex;gap:8px;font-size:11px;color:var(--muted);margin-top:2px}
+.mi svg{display:block;width:100%;height:30px;margin-top:4px}
 #etable{table-layout:fixed;width:100%;font-size:12.5px}
 #etable th,#etable td{white-space:normal;word-break:break-word;padding:5px 6px;vertical-align:middle;line-height:1.25}
 #etable td.n,#etable th.n{white-space:nowrap}
@@ -107,6 +115,10 @@ svg text{fill:var(--muted);font-size:11px}
   <div id="error" class="card msg hidden"></div>
 
   <div id="tab-overview">
+    <section class="card" id="mktCard" style="margin-bottom:16px">
+      <h2>Markets &amp; key indicators <span class="sub" id="mktAsOf"></span></h2>
+      <div id="mkt" class="mkt"></div>
+    </section>
     <div class="grid kpis" id="kpis"></div>
     <section class="grid two">
       <div class="card"><h2>Top 10 gainers (1 day)</h2><div class="tablewrap"><table id="gainers"></table></div></div>
@@ -183,7 +195,7 @@ svg text{fill:var(--muted);font-size:11px}
 (function(){
 "use strict";
 let UP=[30,142,78],DN=[198,40,40];
-const S={earn:null,esort:{k:"next_earnings",dir:1},list:"sp500",news:null,latest:[],hist:[],sector:"",metric:"chg_1d",trend:"cum",tab:"overview",sort:{k:"chg_1d",dir:-1}};
+const S={ind:[],indPx:new Map(),earn:null,esort:{k:"next_earnings",dir:1},list:"sp500",news:null,latest:[],hist:[],sector:"",metric:"chg_1d",trend:"cum",tab:"overview",sort:{k:"chg_1d",dir:-1}};
 const $=s=>document.querySelector(s);
 const PALETTE=["#2563eb","#e11d48","#059669","#d97706","#7c3aed","#0891b2","#db2777","#65a30d","#ea580c","#475569","#0d9488"];
 
@@ -359,6 +371,32 @@ function applyConv(v){
   const st=document.documentElement.style;st.setProperty("--up",UP.join(","));st.setProperty("--down",DN.join(","));
   if(S.latest.length)renderAll();
 }
+/* ---------- markets strip ---------- */
+function fmtLevel(r){
+  const v=r.last;if(v==null)return "–";
+  if(r.kind==="yield")return v.toFixed(3)+"%";
+  if(r.kind==="fx")return v<10?v.toFixed(4):v<200?v.toFixed(3):v.toFixed(2);
+  return v.toLocaleString(undefined,{maximumFractionDigits:v<100?2:v<10000?1:0});
+}
+const fmtChg=(r,v)=>v==null?"–":r.kind==="yield"?(v>0?"+":"")+v.toFixed(1)+"bp":pct(v);
+function spark(sym,kind){
+  const p=S.indPx.get(sym)||[];if(p.length<2)return "";
+  const ys=p.map(x=>x.c),lo=Math.min(...ys),hi=Math.max(...ys),W=200,H=30,rg=(hi-lo)||1;
+  const pts=ys.map((y,i)=>`${(i/(ys.length-1)*W).toFixed(1)},${(H-2-(y-lo)/rg*(H-4)).toFixed(1)}`).join(" ");
+  const up=ys[ys.length-1]>=ys[0];
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="rgb(${up?"var(--up)":"var(--down)"})" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>`;
+}
+function renderMarkets(){
+  const rs=S.ind.filter(r=>r.watchlist===S.list).sort((a,b)=>a.order-b.order);
+  $("#mktCard").classList.toggle("hidden",!rs.length);
+  if(!rs.length)return;
+  const first=[...S.indPx.values()].map(p=>p[0]&&p[0].d).filter(Boolean).sort()[0];
+  $("#mktAsOf").textContent=(first?"· mini charts since "+first:"")+" · yields change in basis points; FX quoted as shown";
+  $("#mkt").innerHTML=rs.map(r=>`<div class="mi" title="${esc(r.symbol)} · ${esc(r.date)}"><div class="nm">${esc(r.name)}</div>
+    <div class="lv"><b>${fmtLevel(r)}</b><span class="${cls(r.chg_1d)}">${fmtChg(r,r.chg_1d)}</span></div>
+    <div class="per"><span>5D <b class="${cls(r.chg_5d)}">${fmtChg(r,r.chg_5d)}</b></span><span>1M <b class="${cls(r.chg_1m)}">${fmtChg(r,r.chg_1m)}</b></span><span>YTD <b class="${cls(r.chg_ytd)}">${fmtChg(r,r.chg_ytd)}</b></span></div>
+    ${spark(r.symbol,r.kind)}</div>`).join("");
+}
 /* ---------- news ---------- */
 function renderNews(){
   const n=S.news?Object.assign({},S.news,{items:(S.news.items||[]).filter(i=>(i.watchlist||"sp500")===S.list)}):null;
@@ -449,7 +487,7 @@ function renderEarnings(){
 }
 /* ---------- wiring ---------- */
 function renderAll(){
-  renderKpis();renderMovers();renderTree();renderBars();renderDetail();
+  renderMarkets();renderKpis();renderMovers();renderTree();renderBars();renderDetail();
   if(S.tab==="trends")renderTrends();
   if(S.tab==="news")renderNews();
   if(S.tab==="earnings")renderEarnings();
@@ -502,7 +540,9 @@ function buildHistory(rows){
 function fail(msg){const e=$("#error");e.textContent=msg;e.classList.remove("hidden");$("#asof").textContent="Data unavailable";}
 async function load(){
   try{
-    const [a,b,c,d]=await Promise.all([fetch("data/latest.csv",{cache:"no-store"}),fetch("data/prices.csv",{cache:"no-store"}),fetch("data/news.json",{cache:"no-store"}).catch(()=>null),fetch("data/earnings.csv",{cache:"no-store"}).catch(()=>null)]);
+    const [a,b,c,d,f,g]=await Promise.all([fetch("data/latest.csv",{cache:"no-store"}),fetch("data/prices.csv",{cache:"no-store"}),fetch("data/news.json",{cache:"no-store"}).catch(()=>null),fetch("data/earnings.csv",{cache:"no-store"}).catch(()=>null),fetch("data/indicators.csv",{cache:"no-store"}).catch(()=>null),fetch("data/indicator_prices.csv",{cache:"no-store"}).catch(()=>null)]);
+    if(f&&f.ok){try{S.ind=parseCSV(await f.text()).map(r=>{["last","chg_1d","chg_5d","chg_1m","chg_ytd","order"].forEach(k=>{r[k]=(r[k]===""||r[k]==null)?null:parseFloat(r[k]);});return r;});}catch(_){}}
+    if(g&&g.ok){try{parseCSV(await g.text()).forEach(r=>{if(!S.indPx.has(r.symbol))S.indPx.set(r.symbol,[]);const c=parseFloat(r.close);if(isFinite(c))S.indPx.get(r.symbol).push({d:r.date,c:c});});S.indPx.forEach(p=>p.sort((x,y)=>x.d<y.d?-1:1));}catch(_){}}
     if(d&&d.ok){try{S.earn=new Map(parseCSV(await d.text()).map(r=>{["rev_est_bn","rev_yoy","eps_est","eps_yoy","eps_fy_px"].forEach(k=>{r[k]=(r[k]===""||r[k]===undefined)?null:parseFloat(r[k]);});return [r.ticker,r];}));}catch(_){}}
     if(c&&c.ok){try{S.news=await c.json();}catch(_){}}
     if(!a.ok)throw new Error("latest.csv not found ("+a.status+")");
