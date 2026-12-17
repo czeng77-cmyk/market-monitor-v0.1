@@ -1,42 +1,42 @@
 {
- "generated_utc": "2026-12-16 09:39",
- "data_date": "2026-12-16",
+ "generated_utc": "2026-12-17 01:57",
+ "data_date": "2026-12-17",
  "items": [
-  {
-   "ticker": "6669.TW",
-   "company": "Wiwynn",
-   "sector": "Information Technology",
-   "side": "gainer",
-   "watchlist": "asia",
-   "chg_1d": 0.0985401459854014,
-   "price": 1505.0,
-   "tags": [],
-   "headlines": [],
-   "earnings": "2027-02-25"
-  },
-  {
-   "ticker": "3308.HK",
-   "company": "Zhongji Innolight",
-   "sector": "Information Technology",
-   "side": "gainer",
-   "watchlist": "asia",
-   "chg_1d": 0.0590487706569931,
-   "price": 525.5,
-   "tags": [],
-   "headlines": [],
-   "earnings": null
-  },
   {
    "ticker": "3037.TW",
    "company": "Unimicron",
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.0585106382978724,
-   "price": 597.0,
+   "chg_1d": 0.09045226130653261,
+   "price": 651.0,
    "tags": [],
    "headlines": [],
    "earnings": "2027-02-23"
+  },
+  {
+   "ticker": "3008.TW",
+   "company": "Largan",
+   "sector": "Information Technology",
+   "side": "gainer",
+   "watchlist": "asia",
+   "chg_1d": 0.07160493827160486,
+   "price": 4340.0,
+   "tags": [],
+   "headlines": [],
+   "earnings": "2027-01-27"
+  },
+  {
+   "ticker": "6669.TW",
+   "company": "Wiwynn",
+   "sector": "Information Technology",
+   "side": "gainer",
+   "watchlist": "asia",
+   "chg_1d": 0.06976744186046502,
+   "price": 1610.0,
+   "tags": [],
+   "headlines": [],
+   "earnings": "2027-02-25"
   },
   {
    "ticker": "0100.HK",
@@ -44,8 +44,8 @@
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.05699481865284972,
-   "price": 204.0,
+   "chg_1d": 0.06666666666666665,
+   "price": 217.6,
    "tags": [
     "AI / semis"
    ],
@@ -66,80 +66,79 @@
    "earnings": "2027-03-01"
   },
   {
+   "ticker": "2513.HK",
+   "company": "Z.AI",
+   "sector": "Information Technology",
+   "side": "gainer",
+   "watchlist": "asia",
+   "chg_1d": 0.0543232231779085,
+   "price": 465.8,
+   "tags": [],
+   "headlines": [],
+   "earnings": null
+  },
+  {
    "ticker": "2308.TW",
    "company": "Delta",
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.05658324265505987,
-   "price": 971.0,
+   "chg_1d": 0.05046343975283207,
+   "price": 1020.0,
    "tags": [],
    "headlines": [],
    "earnings": "2027-02-24"
   },
   {
-   "ticker": "2269.HK",
-   "company": "WUXI BIO",
-   "sector": "Health Care",
-   "side": "gainer",
-   "watchlist": "asia",
-   "chg_1d": 0.05578231292517,
-   "price": 46.56,
-   "tags": [],
-   "headlines": [],
-   "earnings": "2027-03-30"
-  },
-  {
-   "ticker": "2454.TW",
-   "company": "Mediatek",
+   "ticker": "3308.HK",
+   "company": "Zhongji Innolight",
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.046199701937406745,
-   "price": 3510.0,
+   "chg_1d": 0.04091341579448149,
+   "price": 547.0,
+   "tags": [],
+   "headlines": [],
+   "earnings": null
+  },
+  {
+   "ticker": "000660.KS",
+   "company": "SK Hynix",
+   "sector": "Information Technology",
+   "side": "gainer",
+   "watchlist": "asia",
+   "chg_1d": 0.040391156462584954,
+   "price": 1223500.0,
    "tags": [
-    "Analyst call",
-    "AI / semis",
-    "Product / contract"
+    "Earnings",
+    "M&A / deals"
    ],
    "headlines": [
     {
-     "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
-     "publisher": "Benzinga",
-     "url": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html",
-     "time": "2026-12-16 01:30 UTC"
+     "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/16/micron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring/",
+     "time": "2026-12-16 23:53 UTC"
     },
     {
-     "title": "Broadcom Is \u201cTaking Some Incremental Share\u201d at Amazon and Google, per an Analyst. Amazon\u2019s Nvidia Order Says Otherwise",
+     "title": "Omdia Still Sees DRAM Prices Up 30% in 2027 After 322% This Year. Micron\u2019s Bears Are a Year Early",
      "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/broadcom-is-taking-some-incremental-share-at-amazon-and-google-per-an-analyst-amazons-nvidia-order-says-otherwise?ref=yahoofinance&tlnk=yf-261215-5652m8vm",
-     "time": "2026-12-15 15:08 UTC"
+     "url": "https://www.tikr.com/blog/omdia-still-sees-dram-prices-up-30-in-2027-after-322-this-year-microns-bears-are-a-year-early?ref=yahoofinance&tlnk=yf-261216-mc5fw57m",
+     "time": "2026-12-16 23:06 UTC"
     },
     {
-     "title": "Qualcomm and MediaTek Are \u201cAlready Designing Around\u201d Micron\u2019s Car Memory, per Shay Boloor. Micron Claims the Robot Slot Early",
+     "title": "Micron and SK Hynix Stocks Are \u201cAbsurdly Cheap\u201d Now. Time to Buy?",
      "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/qualcomm-and-mediatek-are-already-designing-around-microns-car-memory-per-shay-boloor-micron-claims-the-robot-slot-early?ref=yahoofinance&tlnk=yf-261214-hxr3wcvc",
-     "time": "2026-12-14 13:06 UTC"
+     "url": "https://www.tikr.com/blog/micron-and-sk-hynix-stocks-are-absurdly-cheap-now-time-to-buy?ref=yahoofinance&tlnk=yf-261216-qp9f9fmx",
+     "time": "2026-12-16 21:21 UTC"
     },
     {
-     "title": "Broadcom Is the Real Winner of Anthropic\u2019s $121 Billion Google Cloud Pledge",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/broadcom-is-the-real-winner-of-anthropics-121-billion-google-cloud-pledge?ref=yahoofinance&tlnk=yf-261214-crf6mvrf",
-     "time": "2026-12-14 13:03 UTC"
+     "title": "\u2018Lock In Committed Supply of a Critical Component,\u2019 Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/16/lock-in-committed-supply-of-a-critical-component-says-dan-ives-micron-just-jumped-8-on-an-8-5-billion-memory-deal-with-apple/",
+     "time": "2026-12-16 20:33 UTC"
     }
    ],
-   "earnings": "2027-02-11"
-  },
-  {
-   "ticker": "3008.TW",
-   "company": "Largan",
-   "sector": "Information Technology",
-   "side": "gainer",
-   "watchlist": "asia",
-   "chg_1d": 0.04516129032258065,
-   "price": 4050.0,
-   "tags": [],
-   "headlines": [],
    "earnings": "2027-01-27"
   },
   {
@@ -148,121 +147,223 @@
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.040704070407040716,
-   "price": 946000.0,
+   "chg_1d": 0.04016913319238902,
+   "price": 984000.0,
    "tags": [],
    "headlines": [],
    "earnings": "2027-01-21"
   },
   {
-   "ticker": "2359.HK",
-   "company": "WUXI APPTEC",
-   "sector": "Health Care",
+   "ticker": "0992.HK",
+   "company": "LENOVO GROUP",
+   "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "asia",
-   "chg_1d": 0.03831417624521083,
-   "price": 189.7,
-   "tags": [],
-   "headlines": [],
-   "earnings": "2027-03-22"
+   "chg_1d": 0.0395984383714445,
+   "price": 18.64,
+   "tags": [
+    "AI / semis"
+   ],
+   "headlines": [
+    {
+     "title": "Update: Market Chatter: Alibaba Executive's Firm Accessed Restricted Nvidia Hopper Chips",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-alibaba-executive-apos-112305221.html",
+     "time": "2026-12-16 11:23 UTC"
+    },
+    {
+     "title": "Market Chatter: Alibaba Executive's Firm Accessed Restricted Nvidia Hopper Chips",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/technology/articles/market-chatter-alibaba-executive-apos-094445271.html",
+     "time": "2026-12-15 09:44 UTC"
+    }
+   ],
+   "earnings": "2027-02-10"
   },
   {
-   "ticker": "1929.HK",
-   "company": "CHOW TAI FOOK",
+   "ticker": "3968.HK",
+   "company": "CM BANK",
+   "sector": "Financials",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.03600782778864975,
+   "price": 49.26,
+   "tags": [],
+   "headlines": [],
+   "earnings": "2027-03-29"
+  },
+  {
+   "ticker": "9901.HK",
+   "company": "NEW ORIENTAL - S",
    "sector": "Consumer Discretionary",
    "side": "loser",
    "watchlist": "asia",
-   "chg_1d": -0.05267558528428096,
-   "price": 11.33,
+   "chg_1d": -0.03581267217630846,
+   "price": 35.0,
    "tags": [],
    "headlines": [],
-   "earnings": "2027-06-08"
+   "earnings": null
   },
   {
-   "ticker": "1876.HK",
-   "company": "BUD APAC",
+   "ticker": "1698.HK",
+   "company": "TME - SW",
+   "sector": "Communication Services",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.032011466794075405,
+   "price": 40.52,
+   "tags": [
+    "M&A / deals"
+   ],
+   "headlines": [
+    {
+     "title": "Tencent Music Entertainment Group Sponsored ADR (TME) Now Trades Above Golden Cross: Time to Buy?",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tencent-music-entertainment-group-sponsored-194614795.html",
+     "time": "2026-12-16 19:46 UTC"
+    }
+   ],
+   "earnings": null
+  },
+  {
+   "ticker": "9866.HK",
+   "company": "NIO - SW",
+   "sector": "Consumer Discretionary",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.025828460038986423,
+   "price": 19.99,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "BYD Frets Over Possible New UK Tariffs On Chinese EVs",
+     "publisher": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/byd-tesla-uk-ev-tariffs-nio-li-auto-xpeng/?src=A00220&yptr=yahoo",
+     "time": "2026-12-16 14:57 UTC"
+    },
+    {
+     "title": "Goldman Sachs Cut Its NIO Target to $3.40. It Still Sees 32% Upside",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/goldman-sachs-cut-its-nio-target-to-3-40-it-still-sees-32-upside?ref=yahoofinance&tlnk=yf-261216-h9pm6prf",
+     "time": "2026-12-16 04:36 UTC"
+    },
+    {
+     "title": "NIO (NIO) Plans EV R And D Venture To Share Technology Costs",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/technology/articles/nio-nio-plans-ev-r-021041184.html",
+     "time": "2026-12-16 02:10 UTC"
+    },
+    {
+     "title": "NIO Stock Has The Bull Case Changed After Battery And Self Driving Progress?",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nio-stock-bull-case-changed-011237170.html",
+     "time": "2026-12-16 01:12 UTC"
+    }
+   ],
+   "earnings": "2027-03-09"
+  },
+  {
+   "ticker": "0027.HK",
+   "company": "GALAXY ENT",
+   "sector": "Consumer Discretionary",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.025608194622279035,
+   "price": 30.44,
+   "tags": [],
+   "headlines": [],
+   "earnings": "2027-02-25"
+  },
+  {
+   "ticker": "0005.HK",
+   "company": "HSBC HOLDINGS",
+   "sector": "Financials",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.023588879528222417,
+   "price": 115.9,
+   "tags": [
+    "Guidance",
+    "M&A / deals",
+    "AI / semis"
+   ],
+   "headlines": [
+    {
+     "title": "London\u2019s FTSE 100 slides to 3-week low ahead expected BoE hike",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-slides-2-085757127.html",
+     "time": "2026-12-16 08:57 UTC"
+    },
+    {
+     "title": "European shares fall for 5th session to 3-week lows amid AI woes",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html",
+     "time": "2026-12-16 08:41 UTC"
+    },
+    {
+     "title": "HSBC to write down $8.5 billion in BoCom stake under accounting change",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-write-down-8-5-071737392.html",
+     "time": "2026-12-16 07:17 UTC"
+    },
+    {
+     "title": "HSBC Drops Bold S&P 500 Forecast for 2027",
+     "publisher": "GuruFocus.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-drops-bold-p-500-174722631.html",
+     "time": "2026-12-14 17:47 UTC"
+    }
+   ],
+   "earnings": "2027-02-23"
+  },
+  {
+   "ticker": "9999.HK",
+   "company": "NTES",
+   "sector": "Communication Services",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.023432923257176386,
+   "price": 166.7,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "NetEase Cloud Music (SEHK:9899) Stock Still Looks Below Fair Value On Cash Flow",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/netease-cloud-music-sehk-9899-151557807.html",
+     "time": "2026-12-15 15:15 UTC"
+    }
+   ],
+   "earnings": null
+  },
+  {
+   "ticker": "9626.HK",
+   "company": "BILIBILI - W",
+   "sector": "Communication Services",
+   "side": "loser",
+   "watchlist": "asia",
+   "chg_1d": -0.023290386521308326,
+   "price": 98.55,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "Bilibili: 3 Key Takeaways for Long-Term Investors",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/earnings/takeaways/2026/12/13/bilibili-3-key-takeaways-for-long-term-investors/",
+     "time": "2026-12-13 19:46 UTC"
+    }
+   ],
+   "earnings": null
+  },
+  {
+   "ticker": "2319.HK",
+   "company": "MENGNIU DAIRY",
    "sector": "Consumer Staples",
    "side": "loser",
    "watchlist": "asia",
-   "chg_1d": -0.04552590266875978,
-   "price": 6.08,
+   "chg_1d": -0.020462633451957313,
+   "price": 22.02,
    "tags": [],
    "headlines": [],
-   "earnings": "2027-02-11"
-  },
-  {
-   "ticker": "1211.HK",
-   "company": "BYD COMPANY",
-   "sector": "Consumer Discretionary",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.044711951848667275,
-   "price": 55.55,
-   "tags": [],
-   "headlines": [
-    {
-     "title": "Combs Dishes on Berkshire Hathaway. He Says Munger Ignored Musk and Won.",
-     "publisher": "Barrons.com",
-     "url": "https://www.barrons.com/articles/combs-berkshire-anthropic-munger-jpmorgan-5625d1e5?siteid=yhoof2&yptr=yahoo",
-     "time": "2026-12-15 21:45 UTC"
-    },
-    {
-     "title": "Michael Burry doubles down on BYD as Tesla faces new questions",
-     "publisher": "TheStreet",
-     "url": "https://www.thestreet.com/investing/stocks/michael-burry-doubles-down-on-byd-as-tesla-faces-new-questions",
-     "time": "2026-12-15 18:33 UTC"
-    },
-    {
-     "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
-     "publisher": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/tesla-stock-jumps-after-eu-votes-to-approve-assisted-driving-125902501.html",
-     "time": "2026-12-15 12:59 UTC"
-    },
-    {
-     "title": "Warren Buffett Made Around $7 Billion Betting On China\u2019s Biggest Car Maker. Now Michael Burry Calls It \u201cThe Most Advantaged Car Company In The World\u201d And Says The Stock Is \u201cAs Cheap As It Has Been In A Long Time\u201d",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/14/warren-buffett-made-around-7-billion-betting-on-chinas-biggest-car-maker-now-michael-burry-calls-it-the-most-advantaged-car-company-in-the-world-and-says-the-stock-is-as-cheap-as-it-has-been/",
-     "time": "2026-12-14 15:09 UTC"
-    }
-   ],
-   "earnings": "2027-04-01"
-  },
-  {
-   "ticker": "0175.HK",
-   "company": "GEELY AUTO",
-   "sector": "Consumer Discretionary",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.03986254295532643,
-   "price": 13.97,
-   "tags": [],
-   "headlines": [
-    {
-     "title": "Volvo confirms talks with Geely over Belgium and China factories",
-     "publisher": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/volvo-confirms-talks-geely-over-190932322.html",
-     "time": "2026-12-15 19:09 UTC"
-    },
-    {
-     "title": "Geely Automobile Holdings (SEHK:175) November Sales Offer Fresh Support For An Undervalued View",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/geely-automobile-holdings-sehk-175-131132775.html",
-     "time": "2026-12-15 13:11 UTC"
-    },
-    {
-     "title": "How UK EV Tariffs Will Impact Geely Stock Investors",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/uk-ev-tariffs-impact-geely-121305141.html",
-     "time": "2026-12-15 12:13 UTC"
-    },
-    {
-     "title": "Geely Automobile Holdings (SEHK:175) Stock Looks Reasonable As Its 97% Three Year Run Continues",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/geely-automobile-holdings-sehk-175-100939579.html",
-     "time": "2026-12-15 10:09 UTC"
-    }
-   ],
-   "earnings": "2027-03-18"
+   "earnings": "2027-03-24"
   },
   {
    "ticker": "2015.HK",
@@ -270,14 +371,20 @@
    "sector": "Consumer Discretionary",
    "side": "loser",
    "watchlist": "asia",
-   "chg_1d": -0.03934987168520099,
-   "price": 44.92,
+   "chg_1d": -0.019145146927871726,
+   "price": 44.06,
    "tags": [
     "Earnings",
     "Guidance",
     "Product / contract"
    ],
    "headlines": [
+    {
+     "title": "BYD Frets Over Possible New UK Tariffs On Chinese EVs",
+     "publisher": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/byd-tesla-uk-ev-tariffs-nio-li-auto-xpeng/?src=A00220&yptr=yahoo",
+     "time": "2026-12-16 14:57 UTC"
+    },
     {
      "title": "Li Auto (LI) Gets A Chris Harris Endorsement As Europe Rollout Nears",
      "publisher": "Simply Wall St.",
@@ -295,122 +402,9 @@
      "publisher": "Simply Wall St.",
      "url": "https://finance.yahoo.com/markets/stocks/articles/li-auto-li-rebounds-earnings-051112100.html",
      "time": "2026-12-16 05:11 UTC"
-    },
-    {
-     "title": "Right Hand Drive MEGA Launch Could Be A Game Changer For Li Auto Stock",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/hand-drive-mega-launch-could-042534545.html",
-     "time": "2026-12-16 04:25 UTC"
     }
    ],
    "earnings": "2027-03-18"
-  },
-  {
-   "ticker": "9866.HK",
-   "company": "NIO - SW",
-   "sector": "Consumer Discretionary",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.0393258426966292,
-   "price": 20.52,
-   "tags": [],
-   "headlines": [
-    {
-     "title": "NIO (NIO) Plans EV R And D Venture To Share Technology Costs",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/technology/articles/nio-nio-plans-ev-r-021041184.html",
-     "time": "2026-12-16 02:10 UTC"
-    },
-    {
-     "title": "NIO Stock Has The Bull Case Changed After Battery And Self Driving Progress?",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nio-stock-bull-case-changed-011237170.html",
-     "time": "2026-12-16 01:12 UTC"
-    },
-    {
-     "title": "NIO (NIO) Could Be 68% Below Fair Value On China EV Subsidy Hopes",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nio-nio-could-68-below-001528991.html",
-     "time": "2026-12-16 00:15 UTC"
-    },
-    {
-     "title": "XPeng Is Still Down 56% in 2026: Did Record Deliveries Just Mark the Bottom?",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/xpeng-is-still-down-56-in-2026-did-record-deliveries-just-mark-the-bottom?ref=yahoofinance&tlnk=yf-261215-p9942g37",
-     "time": "2026-12-15 21:21 UTC"
-    }
-   ],
-   "earnings": "2027-03-09"
-  },
-  {
-   "ticker": "0960.HK",
-   "company": "LONGFOR GROUP",
-   "sector": "Real Estate",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.02941176470588247,
-   "price": 3.63,
-   "tags": [],
-   "headlines": [
-    {
-     "title": "Longfor Group (SEHK:960) Stock May Be Cheap Despite Its 87% Fall",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/longfor-group-sehk-960-stock-181630382.html",
-     "time": "2026-12-14 18:16 UTC"
-    }
-   ],
-   "earnings": "2027-04-01"
-  },
-  {
-   "ticker": "2331.HK",
-   "company": "LI NING",
-   "sector": "Consumer Discretionary",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.0289103039288362,
-   "price": 13.1,
-   "tags": [],
-   "headlines": [],
-   "earnings": "2027-03-18"
-  },
-  {
-   "ticker": "000270.KS",
-   "company": "Kia",
-   "sector": "Consumer Discretionary",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.02831142568250755,
-   "price": 96100.0,
-   "tags": [],
-   "headlines": [],
-   "earnings": "2027-01-27"
-  },
-  {
-   "ticker": "9961.HK",
-   "company": "TRIP.COM - S",
-   "sector": "Consumer Discretionary",
-   "side": "loser",
-   "watchlist": "asia",
-   "chg_1d": -0.02829099307159344,
-   "price": 336.6,
-   "tags": [
-    "AI / semis"
-   ],
-   "headlines": [
-    {
-     "title": "OpenAI Sells ChatGPT Ads Through Chinese Agencies Ahead of Its IPO. What It Means for Microsoft.",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/15/openai-sells-chatgpt-ads-through-chinese-agencies-ahead-of-its-ipo-what-it-means-for-microsoft/",
-     "time": "2026-12-15 11:50 UTC"
-    },
-    {
-     "title": "OpenAI enlists Chinese ad agencies to attract overseas advertisers before 2027 IPO",
-     "publisher": "Proactive",
-     "url": "https://www.proactiveinvestors.com/companies/news/1103562/openai-enlists-chinese-ad-agencies-to-attract-overseas-advertisers-before-2027-ipo-1103562.html",
-     "time": "2026-12-15 09:00 UTC"
-    }
-   ],
-   "earnings": "2027-02-24"
   },
   {
    "ticker": "ORCL",
@@ -418,36 +412,77 @@
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "sp500",
-   "chg_1d": 0.08994624746450319,
-   "price": 107.4687,
-   "tags": [],
+   "chg_1d": 0.098580121703854,
+   "price": 108.32,
+   "tags": [
+    "Earnings",
+    "AI / semis",
+    "Macro / market"
+   ],
    "headlines": [
     {
-     "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
-     "publisher": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM",
-     "time": "2026-12-16 08:56 UTC"
+     "title": "Review & Preview: Miracle on Wall Street?",
+     "publisher": "Barrons.com",
+     "url": "https://www.barrons.com/articles/stocks-today-indexes-rise-tech-enthusaism-179fb755?siteid=yhoof2&yptr=yahoo",
+     "time": "2026-12-17 00:55 UTC"
     },
     {
-     "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
-     "time": "2026-12-16 07:50 UTC"
+     "title": "Oracle wants to help pay power bills near its new data center",
+     "publisher": "TheStreet",
+     "url": "https://www.thestreet.com/technology/oracle-wants-to-help-pay-power-bills",
+     "time": "2026-12-16 22:47 UTC"
     },
     {
-     "title": "Oracle (ORCL) Gets 10% Boost. What Fueled The Rally?",
-     "publisher": "Insider Monkey",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-gets-10-boost-053645962.html",
-     "time": "2026-12-16 05:36 UTC"
+     "title": "Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-oracle-stock-jumps-nearly-4-extending-its-rally-as-ai-cloud-demand-accelerates/",
+     "time": "2026-12-16 22:40 UTC"
     },
     {
-     "title": "Cerebras Systems (CBRS) Soars 7%. This Tech Giant May Hold The Reason",
-     "publisher": "Insider Monkey",
-     "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-systems-cbrs-soars-7-052419903.html",
-     "time": "2026-12-16 05:24 UTC"
+     "title": "Earnings Calendar and Analysis for This Week",
+     "publisher": "Kiplinger",
+     "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
+     "time": "2026-12-16 22:35 UTC"
     }
    ],
    "earnings": "2027-03-11"
+  },
+  {
+   "ticker": "DDOG",
+   "company": "Datadog, Inc. Class A Common Stock",
+   "sector": "Information Technology",
+   "side": "gainer",
+   "watchlist": "sp500",
+   "chg_1d": 0.06267045454545461,
+   "price": 187.03,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "Flat Market? Rule Breakers Want Stocks That Ran!",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/16/flat-market-rule-breakers-want-stocks-that-ran/",
+     "time": "2026-12-16 16:42 UTC"
+    },
+    {
+     "title": "Datadog vs. SentinelOne: Which Tech Stock Is a Better Buy for 2027?",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/16/datadog-vs-sentinelone-which-tech-stock-is-a-better-buy-for-2027/",
+     "time": "2026-12-16 15:56 UTC"
+    },
+    {
+     "title": "Datadog, Inc. (DDOG) Is a Trending Stock: Facts to Know Before Betting on It",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-inc-ddog-trending-stock-130005368.html",
+     "time": "2026-12-16 13:00 UTC"
+    },
+    {
+     "title": "What Does Datadog (DDOG) Joining A Larger Cap Index Tier Change?",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-datadog-ddog-joining-larger-121303640.html",
+     "time": "2026-12-16 12:13 UTC"
+    }
+   ],
+   "earnings": "2027-02-11"
   },
   {
    "ticker": "ILMN",
@@ -455,12 +490,18 @@
    "sector": "Health Care",
    "side": "gainer",
    "watchlist": "sp500",
-   "chg_1d": 0.04384086835291767,
-   "price": 209.645,
+   "chg_1d": 0.04899422425811584,
+   "price": 210.68,
    "tags": [
     "Product / contract"
    ],
    "headlines": [
+    {
+     "title": "Cathie Wood Keeps Selling Illumina, Down 23% Since September. Is She Right?",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/cathie-wood-just-sold-6-million-of-illumina?ref=yahoofinance&tlnk=yf-261216-j8pwcvw4",
+     "time": "2026-12-16 16:34 UTC"
+    },
     {
      "title": "How FDA Cancer Test Approval Will Impact Illumina (ILMN) Investors",
      "publisher": "Simply Wall St.",
@@ -482,35 +523,35 @@
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "sp500",
-   "chg_1d": 0.042352081811541264,
-   "price": 128.4282,
+   "chg_1d": 0.0487785082379677,
+   "price": 129.22,
    "tags": [
-    "Macro / market"
+    "AI / semis"
    ],
    "headlines": [
     {
-     "title": "Anthropic Stock Draws Bullish Wall Street Price Targets Up To $300 After IPO Quiet Period",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/videos/anthropic-stock-draws-bullish-wall-street-price-targets-up-to-300-after-ipo-quiet-period/",
-     "time": "2026-12-16 08:00 UTC"
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "publisher": "TechCrunch",
+     "url": "https://finance.yahoo.com/technology/ai/articles/former-ai-researchers-allege-openai-002158277.html",
+     "time": "2026-12-17 00:21 UTC"
     },
     {
-     "title": "Zacks.com featured highlights include Parker-Hannifin, TE Connectivity, Arista Networks, Host Hotels & Resorts and United Rentals",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-parker-075500817.html",
-     "time": "2026-12-16 07:55 UTC"
+     "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
+     "publisher": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html",
+     "time": "2026-12-16 22:13 UTC"
     },
     {
-     "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html",
-     "time": "2026-12-16 07:50 UTC"
+     "title": "Global security infrastructure needs to be prioritized in the AI age",
+     "publisher": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/global-security-infrastructure-needs-to-be-prioritized-in-the-ai-age-220257002.html",
+     "time": "2026-12-16 22:02 UTC"
     },
     {
-     "title": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027",
-     "publisher": "Motley Fool",
-     "url": "https://www.fool.com/investing/2026/12/16/prediction-anthropic-stock-will-be-worth-this-much-by-the-end-of-2027/",
-     "time": "2026-12-16 06:20 UTC"
+     "title": "What's being misread about Nvidia's chip financing as GPU prices rise",
+     "publisher": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html",
+     "time": "2026-12-16 22:00 UTC"
     }
    ],
    "earnings": null
@@ -521,8 +562,8 @@
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "sp500",
-   "chg_1d": 0.03955828906905223,
-   "price": 74.37,
+   "chg_1d": 0.04389152921442552,
+   "price": 74.68,
    "tags": [
     "Earnings",
     "M&A / deals",
@@ -530,103 +571,52 @@
    ],
    "headlines": [
     {
+     "title": "Billionaire Investor Doubled Down on Flex Ahead of Its AI Spinoff, but the Stock Kept Sliding",
+     "publisher": "Benzinga",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-investor-doubled-down-flex-160006755.html",
+     "time": "2026-12-16 16:00 UTC"
+    },
+    {
+     "title": "Flex's Acquisition-Led Expansion: Can Growth Outpace Rising Debt?",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/flexs-acquisition-led-expansion-growth-121700033.html",
+     "time": "2026-12-16 12:17 UTC"
+    },
+    {
+     "title": "Airbus Stock Leads A Search For Developed Market Exporters In A Stronger Dollar",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/airbus-stock-leads-search-developed-121154183.html",
+     "time": "2026-12-16 12:11 UTC"
+    },
+    {
      "title": "How Will Jabil Stock React To Its Upcoming Earnings?",
      "publisher": "Trefis",
      "url": "https://www.trefis.com/stock/jbl/articles/634844/how-will-jabil-stock-react-to-its-upcoming-earnings-3/2026-12-15",
      "time": "2026-12-15 15:49 UTC"
-    },
-    {
-     "title": "3 Top-Ranked Electronics Miscellaneous Products Stocks to Buy for 2027",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/technology/articles/3-top-ranked-electronics-miscellaneous-132200042.html",
-     "time": "2026-12-15 13:22 UTC"
-    },
-    {
-     "title": "Flex Targets 7% Margin as Axiom Spin-Off Reshapes $21 Billion Business",
-     "publisher": "MarketBeat",
-     "url": "https://www.marketbeat.com/instant-alerts/event-flex-targets-7-margin-as-axiom-spin-off-reshapes-21-billion-business-2026-12-15/?utm_source=yahoofinance&utm_medium=yahoofinance",
-     "time": "2026-12-15 07:12 UTC"
-    },
-    {
-     "title": "Buy 3 Top-Ranked AI Infrastructure Giants Despite Recent Turbulence",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/technology/ai/articles/buy-3-top-ranked-ai-123000854.html",
-     "time": "2026-12-14 12:30 UTC"
     }
    ],
    "earnings": "2027-01-27"
   },
   {
-   "ticker": "NRG",
-   "company": "NRG Energy, Inc.",
-   "sector": "Utilities",
-   "side": "gainer",
-   "watchlist": "sp500",
-   "chg_1d": 0.03800600901352036,
-   "price": 103.6449,
-   "tags": [],
-   "headlines": [
-    {
-     "title": "Vistra Can\u2019t Shake Its 2026 Slump: Why Wells Fargo Sees 55% Upside",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/vistra-cant-shake-its-2026-slump-why-wells-fargo-sees-55-upside?ref=yahoofinance&tlnk=yf-261215-879fv2f4",
-     "time": "2026-12-15 13:51 UTC"
-    },
-    {
-     "title": "How Will CEG's Capital Allocation Strategy Support Long-Term Growth?",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/cegs-capital-allocation-strategy-support-163800559.html",
-     "time": "2026-12-14 16:38 UTC"
-    },
-    {
-     "title": "US Data Centers Will Need \u201cAbout 108 Gigawatts of Power\u201d by 2030, per Squawk Pod Guest. GE Vernova Holds Turbines",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/us-data-centers-will-need-about-108-gigawatts-of-power-by-2030-per-squawk-pod-guest-ge-vernova-holds-turbines?ref=yahoofinance&tlnk=yf-261212-2w942jx6",
-     "time": "2026-12-12 15:36 UTC"
-    }
-   ],
-   "earnings": "2027-02-24"
-  },
-  {
-   "ticker": "WDC",
-   "company": "Western Digital Corp.",
+   "ticker": "TWLO",
+   "company": "Twilio Inc.",
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "sp500",
-   "chg_1d": 0.03510385286189943,
-   "price": 326.42,
+   "chg_1d": 0.04304186101434726,
+   "price": 176.66,
    "tags": [
-    "Earnings",
-    "M&A / deals",
-    "Capital return"
+    "M&A / deals"
    ],
    "headlines": [
     {
-     "title": "Sandisk vs. Western Digital: Which Memory Stock Is a Better Buy for 2027?",
-     "publisher": "Motley Fool",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/15/sandisk-vs-western-digital-which-memory-stock-is-a-better-buy-for-2027/",
-     "time": "2026-12-15 18:24 UTC"
-    },
-    {
-     "title": "Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/15/micron-just-unlocked-a-35-billion-buyback-days-before-december-17-earnings/",
-     "time": "2026-12-15 17:45 UTC"
-    },
-    {
-     "title": "A 65-Year-Old Who Bought 1,000 Western Digital Shares at $172 Just Watched the Stock Rise 4%. Here\u2019s How Much His Gain Has Grown",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/15/a-65-year-old-who-bought-1000-western-digital-shares-at-172-just-watched-the-stock-rise-4-heres-how-much-his-gain-has-grown/",
-     "time": "2026-12-15 16:56 UTC"
-    },
-    {
-     "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html",
-     "time": "2026-12-15 15:25 UTC"
+     "title": "6 software stocks to buy for 2027: Mizuho",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/6-software-stocks-buy-2027-120241704.html",
+     "time": "2026-12-16 12:02 UTC"
     }
    ],
-   "earnings": "2027-01-28"
+   "earnings": "2027-02-11"
   },
   {
    "ticker": "EQIX",
@@ -634,8 +624,8 @@
    "sector": "Real Estate",
    "side": "gainer",
    "watchlist": "sp500",
-   "chg_1d": 0.02972108377707139,
-   "price": 1007.51,
+   "chg_1d": 0.04267040053964011,
+   "price": 1020.18,
    "tags": [
     "Analyst call",
     "AI / semis"
@@ -669,164 +659,137 @@
    "earnings": "2027-02-10"
   },
   {
-   "ticker": "CEG",
-   "company": "Constellation Energy Corporation Common Stock",
-   "sector": "Utilities",
+   "ticker": "FFIV",
+   "company": "F5, Inc. Common Stock",
+   "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "sp500",
-   "chg_1d": 0.029232074671192265,
-   "price": 242.59,
+   "chg_1d": 0.04175333570087769,
+   "price": 410.68,
    "tags": [
     "Earnings",
-    "M&A / deals"
-   ],
-   "headlines": [
-    {
-     "title": "Constellation Energy (CEG) Stock May Look Reasonable After Fresh Nuclear Growth News",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-ceg-stock-may-220937728.html",
-     "time": "2026-12-15 22:09 UTC"
-    },
-    {
-     "title": "Constellation Energy Is Down 36% in 2026 Despite a 66% Earnings Jump: Sell, or Load Up?",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/constellation-energy-is-down-36-in-2026-despite-a-66-earnings-jump-sell-or-load-up?ref=yahoofinance&tlnk=yf-261215-4m63xr2c",
-     "time": "2026-12-15 20:36 UTC"
-    },
-    {
-     "title": "Trump Media Stock Closes at an All-Time Low as Shareholders Approve a Fusion Merger",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/15/trump-media-stock-closes-at-an-all-time-low-as-shareholders-approve-a-fusion-merger/",
-     "time": "2026-12-15 17:43 UTC"
-    },
-    {
-     "title": "Vistra Can\u2019t Shake Its 2026 Slump: Why Wells Fargo Sees 55% Upside",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/vistra-cant-shake-its-2026-slump-why-wells-fargo-sees-55-upside?ref=yahoofinance&tlnk=yf-261215-879fv2f4",
-     "time": "2026-12-15 13:51 UTC"
-    }
-   ],
-   "earnings": "2027-02-24"
-  },
-  {
-   "ticker": "LITE",
-   "company": "Lumentum Holdings Inc. Common Stock",
-   "sector": "Information Technology",
-   "side": "gainer",
-   "watchlist": "sp500",
-   "chg_1d": 0.0287453264933486,
-   "price": 591.58,
-   "tags": [
-    "M&A / deals",
     "AI / semis"
    ],
    "headlines": [
     {
-     "title": "53% Upside for Coherent? JPMorgan Thinks So, and Here\u2019s How",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/51-upside-for-coherent-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-p97gvx26",
-     "time": "2026-12-16 01:19 UTC"
-    },
-    {
-     "title": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+     "title": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
      "publisher": "Investor's Business Daily",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo",
-     "time": "2026-12-15 21:31 UTC"
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
+     "time": "2026-12-17 01:45 UTC"
     },
     {
-     "title": "Marvell\u2019s (MRVL) Growth Has More Room to Run",
-     "publisher": "TipRanks",
-     "url": "https://finance.yahoo.com/technology/articles/marvell-mrvl-growth-more-room-211000245.html",
-     "time": "2026-12-15 21:10 UTC"
+     "title": "5 stocks poised to gain from data center post-quantum cryptography upgrades",
+     "publisher": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-poised-gain-data-122619343.html",
+     "time": "2026-12-16 12:26 UTC"
     },
     {
-     "title": "AXT Is Up 95% in 2026 but 78% Below Its May High. With Demand \u201cOutpacing Supply,\u201d Is It Time to Buy?",
-     "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/axt-is-up-106-in-2026-but-76-below-its-may-high-with-demand-outpacing-supply-is-it-time-to-buy?ref=yahoofinance&tlnk=yf-261215-7fj7rfxc",
-     "time": "2026-12-15 18:20 UTC"
+     "title": "F5 Sees Quantum Security Driving Faster Upgrades as AI Demand Grows",
+     "publisher": "MarketBeat",
+     "url": "https://www.marketbeat.com/instant-alerts/event-f5-sees-quantum-security-driving-faster-upgrades-as-ai-demand-grows-2026-12-15/?utm_source=yahoofinance&utm_medium=yahoofinance",
+     "time": "2026-12-15 06:12 UTC"
     }
    ],
-   "earnings": "2027-02-02"
+   "earnings": "2027-01-26"
   },
   {
-   "ticker": "HPE",
-   "company": "Hewlett Packard Enterprise Company",
+   "ticker": "IRM",
+   "company": "Iron Mountain Inc.",
+   "sector": "Real Estate",
+   "side": "gainer",
+   "watchlist": "sp500",
+   "chg_1d": 0.03601216759886183,
+   "price": 105.58,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "Iron Mountain Stock: Is IRM Outperforming the Real Estate Sector?",
+     "publisher": "Barchart",
+     "url": "https://www.barchart.com/story/news/9306024/iron-mountain-stock-is-irm-outperforming-the-real-estate-sector",
+     "time": "2026-12-16 10:44 UTC"
+    }
+   ],
+   "earnings": "2027-02-11"
+  },
+  {
+   "ticker": "NTAP",
+   "company": "NetApp, Inc",
    "sector": "Information Technology",
    "side": "gainer",
    "watchlist": "sp500",
-   "chg_1d": 0.02581423401688787,
-   "price": 42.52,
+   "chg_1d": 0.02898550724637672,
+   "price": 169.69,
    "tags": [
-    "AI / semis"
+    "Earnings",
+    "Guidance"
    ],
    "headlines": [
     {
-     "title": "CSCO is Overvalued at 20.79X P/E: Should You Still Buy the Stock?",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/csco-overvalued-20-79x-p-173200352.html",
-     "time": "2026-12-15 17:32 UTC"
+     "title": "Sandisk Up 4%, SK Hynix Up 5% as Memory Stocks Rebound Ahead of Micron Earnings",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/sandisk-up-4-sk-hynix-up-5-as-memory-stocks-rebound-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261216-xq88m89v",
+     "time": "2026-12-16 14:38 UTC"
     },
     {
-     "title": "6 HPE Executives Just Sold $21.5 Million of Stock",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/15/6-hpe-executives-just-sold-21-5-million-of-stock/",
-     "time": "2026-12-15 15:23 UTC"
+     "title": "How Is NetApp\u2019s Stock Performance Compared to Other Tech Software Stocks",
+     "publisher": "Barchart",
+     "url": "https://www.barchart.com/story/news/9288306/how-is-netapps-stock-performance-compared-to-other-tech-software-stocks",
+     "time": "2026-12-15 12:50 UTC"
     },
     {
-     "title": "AI Leadership Shake Up Might Change The Case For Investing In AMD Stock",
+     "title": "Will Raised Guidance Change NetApp (NTAP) Narrative",
      "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ai-leadership-shake-might-change-151013446.html",
-     "time": "2026-12-15 15:10 UTC"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/raised-guidance-change-netapp-ntap-181336118.html",
+     "time": "2026-12-14 18:13 UTC"
     },
     {
-     "title": "Can SK hynix's HBM, DRAM & NAND Portfolio Drive Long-Term Growth?",
+     "title": "WDC Unveils TrackFlex: Can It Fuel UltraSMR Adoption & Storage Business?",
      "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/technology/articles/sk-hynixs-hbm-dram-nand-143300702.html",
-     "time": "2026-12-15 14:33 UTC"
+     "url": "https://finance.yahoo.com/technology/articles/wdc-unveils-trackflex-fuel-ultrasmr-150100624.html",
+     "time": "2026-12-14 15:01 UTC"
     }
    ],
-   "earnings": "2027-03-02"
+   "earnings": "2027-03-04"
   },
   {
-   "ticker": "PFE",
-   "company": "Pfizer Inc.",
-   "sector": "Health Care",
+   "ticker": "AZO",
+   "company": "AutoZone, Inc.",
+   "sector": "Consumer Discretionary",
    "side": "loser",
    "watchlist": "sp500",
-   "chg_1d": -0.044563662374821233,
-   "price": 26.714,
+   "chg_1d": -0.05701915989098738,
+   "price": 2954.1799,
    "tags": [
-    "Guidance",
-    "Product / contract",
+    "M&A / deals",
     "Macro / market"
    ],
    "headlines": [
     {
-     "title": "High-Deductible Medigap Plan G Comes With a $3,050 Deductible in 2027. Here\u2019s How Much SPHD It Takes to Cover It",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/etf/2026/12/15/high-deductible-medigap-plan-g-comes-with-a-3050-deductible-in-2027-heres-how-much-sphd-it-takes-to-cover-it/",
-     "time": "2026-12-16 01:33 UTC"
+     "title": "Analysts' Top S&P 500 Stocks to Buy Now",
+     "publisher": "Kiplinger",
+     "url": "https://www.kiplinger.com/investing/analysts-top-sandp-500-stocks-to-buy-now",
+     "time": "2026-12-16 13:31 UTC"
     },
     {
-     "title": "Pfizer Targets 2027 ELREXFIO Label Expansion After Two Phase 3 Trial Wins",
-     "publisher": "MarketBeat",
-     "url": "https://www.marketbeat.com/instant-alerts/event-pfizer-targets-2027-elrexfio-label-expansion-after-two-phase-3-trial-wins-2026-12-15/?utm_source=yahoofinance&utm_medium=yahoofinance",
-     "time": "2026-12-16 00:12 UTC"
+     "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131247045.html",
+     "time": "2026-12-16 13:12 UTC"
     },
     {
-     "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates",
-     "publisher": "Motley Fool",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/",
-     "time": "2026-12-15 22:58 UTC"
-    },
-    {
-     "title": "Pfizer (PFE) Dips More Than Broader Market: What You Should Know",
+     "title": "Investors Heavily Search AutoZone, Inc. (AZO): Here is What You Need to Know",
      "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/pfizer-pfe-dips-more-broader-214503733.html",
-     "time": "2026-12-15 21:45 UTC"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-autozone-inc-130003670.html",
+     "time": "2026-12-16 13:00 UTC"
+    },
+    {
+     "title": "Review & Preview: Wiped Out",
+     "publisher": "Barrons.com",
+     "url": "https://www.barrons.com/articles/stocks-today-dow-erases-annual-gains-6223f9ea?siteid=yhoof2&yptr=yahoo",
+     "time": "2026-12-16 00:55 UTC"
     }
    ],
-   "earnings": "2027-02-02"
+   "earnings": "2027-03-02"
   },
   {
    "ticker": "JKHY",
@@ -834,13 +797,25 @@
    "sector": "Financials",
    "side": "loser",
    "watchlist": "sp500",
-   "chg_1d": -0.04045941007569831,
-   "price": 147.04,
+   "chg_1d": -0.053576089793787585,
+   "price": 145.03,
    "tags": [
     "Analyst call",
     "Macro / market"
    ],
    "headlines": [
+    {
+     "title": "What Makes Jack Henry (JKHY) a Strong Bet?",
+     "publisher": "Insider Monkey",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/makes-jack-henry-jkhy-strong-161916465.html",
+     "time": "2026-12-16 16:19 UTC"
+    },
+    {
+     "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/",
+     "time": "2026-12-16 13:47 UTC"
+    },
     {
      "title": "Jack Henry Stocks Fall 4.04% After Barclays Downgrade on Community Bank Cyber Risks",
      "publisher": "GuruFocus.com",
@@ -851,133 +826,50 @@
    "earnings": "2027-02-02"
   },
   {
-   "ticker": "COIN",
-   "company": "Coinbase Global, Inc. Class A Common Stock",
-   "sector": "Financials",
-   "side": "loser",
-   "watchlist": "sp500",
-   "chg_1d": -0.03833562150174252,
-   "price": 91.06,
-   "tags": [],
-   "headlines": [
-    {
-     "title": "Coinbase (COIN) Raised Bitcoin Backed Borrowing Caps To $15 Million",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-coin-raised-bitcoin-backed-080843132.html",
-     "time": "2026-12-16 08:08 UTC"
-    },
-    {
-     "title": "COIN And CRCL Stocks Hit 52-Week Lows: Cathie Wood's Ark Doubles Down On Coinbase And Circle",
-     "publisher": "Stocktwits",
-     "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-coinbase-circle-crypto-stocks-52-week-lows/cN56x58RaRa",
-     "time": "2026-12-16 04:52 UTC"
-    },
-    {
-     "title": "Stocks to Watch Recap: Oracle, Anthropic, Strategy",
-     "publisher": "The Wall Street Journal",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/stocks-to-watch-oracle-astrazeneca-strategy-x8UsdGHsFBkcU5BgvwKR?siteid=yhoof2&yptr=yahoo",
-     "time": "2026-12-15 22:05 UTC"
-    },
-    {
-     "title": "Michael Saylor\u2019s Strategy Bought Just 500 Bitcoin Last Week. Yet, MSTR Stock Has Plunged 49% in a Month to a Multi-Year Low",
-     "publisher": "24/7 Wall St.",
-     "url": "https://247wallst.com/investing/2026/12/15/michael-saylors-strategy-bought-just-500-bitcoin-last-week-yet-mstr-stock-has-plunged-49-in-a-month-to-a-multi-year-low/",
-     "time": "2026-12-15 20:02 UTC"
-    }
-   ],
-   "earnings": "2027-02-11"
-  },
-  {
-   "ticker": "AZO",
-   "company": "AutoZone, Inc.",
+   "ticker": "ULTA",
+   "company": "Ulta Beauty, Inc. Common Stock",
    "sector": "Consumer Discretionary",
    "side": "loser",
    "watchlist": "sp500",
-   "chg_1d": -0.03668278520935564,
-   "price": 3017.8899,
-   "tags": [],
-   "headlines": [
-    {
-     "title": "Review & Preview: Wiped Out",
-     "publisher": "Barrons.com",
-     "url": "https://www.barrons.com/articles/stocks-today-dow-erases-annual-gains-6223f9ea?siteid=yhoof2&yptr=yahoo",
-     "time": "2026-12-16 00:55 UTC"
-    },
-    {
-     "title": "A DIY Boom Ahead?",
-     "publisher": "Barrons.com",
-     "url": "https://www.barrons.com/articles/a-diy-boom-ahead-0695ef57?siteid=yhoof2&yptr=yahoo",
-     "time": "2026-12-15 18:49 UTC"
-    },
-    {
-     "title": "3 Auto Parts Stocks for 2027 as Drivers Keep Old Vehicles on the Road",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-auto-parts-stocks-2027-145500724.html",
-     "time": "2026-12-14 14:55 UTC"
-    }
-   ],
-   "earnings": "2027-03-02"
-  },
-  {
-   "ticker": "ADBE",
-   "company": "Adobe Inc.",
-   "sector": "Information Technology",
-   "side": "loser",
-   "watchlist": "sp500",
-   "chg_1d": -0.03259649636461237,
-   "price": 198.25,
+   "chg_1d": -0.051193134134561946,
+   "price": 599.2,
    "tags": [
-    "Earnings",
-    "Analyst call",
-    "M&A / deals",
-    "AI / semis"
+    "M&A / deals"
    ],
    "headlines": [
     {
-     "title": "Comcast upgraded, McCormick downgraded: Wall Street's top analyst calls",
-     "publisher": "The Fly",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-downgraded-block-upgraded-wall-134911563.html",
-     "time": "2026-12-15 14:35 UTC"
+     "title": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy",
+     "publisher": "WWD",
+     "url": "https://wwd.com/beauty-industry-news/skin-care/procter-gamble-beauty-acquire-drmtlgy-1239501587/",
+     "time": "2026-12-16 18:00 UTC"
     },
     {
-     "title": "Can U.S. software stocks shake off AI volatility for a steadier 2027?",
-     "publisher": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/u-software-stocks-shake-off-130253751.html",
-     "time": "2026-12-15 13:02 UTC"
-    },
-    {
-     "title": "Adobe Stock (ADBE) Looks Like a Value Buy After Its Latest Earnings",
-     "publisher": "TipRanks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-stock-adbe-looks-value-204800867.html",
-     "time": "2026-12-14 20:48 UTC"
-    },
-    {
-     "title": "2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide",
-     "publisher": "MarketBeat",
-     "url": "https://www.marketbeat.com/articles/2-cybersecurity-stocks-to-buy-and-1-ai-software-stock-to-avoid-as-chip-stocks-slide/?utm_source=yahoofinance&utm_medium=yahoofinance",
-     "time": "2026-12-14 16:50 UTC"
+     "title": "Target vs. Walmart: Which Stock Is Better Positioned for 2027?",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/14/target-vs-walmart-which-stock-is-better-positioned-for-2027/",
+     "time": "2026-12-14 13:11 UTC"
     }
    ],
    "earnings": "2027-03-11"
   },
   {
-   "ticker": "FISV",
-   "company": "Fiserv, Inc. Common Stock",
-   "sector": "Financials",
+   "ticker": "NVR",
+   "company": "NVR, Inc.",
+   "sector": "Consumer Discretionary",
    "side": "loser",
    "watchlist": "sp500",
-   "chg_1d": -0.03219814241486074,
-   "price": 46.89,
+   "chg_1d": -0.04956039519236266,
+   "price": 4943.9399,
    "tags": [],
    "headlines": [
     {
-     "title": "Visa, Fiserv react to cyberthreats",
-     "publisher": "Payments Dive",
-     "url": "https://www.paymentsdive.com/news/visa-fiserv-react-to-cyberthreats/877233/",
-     "time": "2026-12-14 16:01 UTC"
+     "title": "How Is NVR\u2019s Stock Performance Compared to Other Home Construction Stocks?",
+     "publisher": "Barchart",
+     "url": "https://www.barchart.com/story/news/9308137/how-is-nvrs-stock-performance-compared-to-other-home-construction-stocks",
+     "time": "2026-12-16 12:47 UTC"
     }
    ],
-   "earnings": "2027-02-10"
+   "earnings": "2027-01-27"
   },
   {
    "ticker": "EXPE",
@@ -985,113 +877,78 @@
    "sector": "Consumer Discretionary",
    "side": "loser",
    "watchlist": "sp500",
-   "chg_1d": -0.030530863171886802,
-   "price": 233.39,
+   "chg_1d": -0.049347844147212716,
+   "price": 228.86,
    "tags": [
     "Analyst call",
-    "AI / semis",
-    "Management",
     "Macro / market"
    ],
    "headlines": [
+    {
+     "title": "EXPE or VIK: Which Is the Better Value Stock Right Now?",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/expe-vik-better-value-stock-154004464.html",
+     "time": "2026-12-16 15:40 UTC"
+    },
+    {
+     "title": "Expedia and THOR Industries have been highlighted as Zacks Bull and Bear of the Day",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/expedia-thor-industries-highlighted-zacks-142700183.html",
+     "time": "2026-12-16 14:27 UTC"
+    },
+    {
+     "title": "Bull of the Day: Expedia Group (EXPE)",
+     "publisher": "Zacks",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bull-day-expedia-group-expe-100600479.html",
+     "time": "2026-12-16 10:06 UTC"
+    },
     {
      "title": "Expedia Stocks Fall 4.51% as Selling Extends After Jefferies Downgrade to Hold",
      "publisher": "GuruFocus.com",
      "url": "https://finance.yahoo.com/markets/stocks/articles/expedia-stocks-fall-4-51-194942896.html",
      "time": "2026-12-15 19:49 UTC"
-    },
-    {
-     "title": "What Just Happened To Expedia Stock?",
-     "publisher": "Trefis",
-     "url": "https://www.trefis.com/stock/expe/articles/635009/what-just-happened-to-expedia-stock/2026-12-15",
-     "time": "2026-12-15 12:53 UTC"
-    },
-    {
-     "title": "Expedia\u2019s CEO on AI agents: \u201cAny time there\u2019s a big technology shift, it\u2019s always an opportunity\u201d",
-     "publisher": "Fortune",
-     "url": "https://finance.yahoo.com/video/expedia-ceo-ai-agents-time-030013353.html",
-     "time": "2026-12-14 03:00 UTC"
     }
    ],
    "earnings": "2027-02-11"
   },
   {
-   "ticker": "KR",
-   "company": "The Kroger Co.",
-   "sector": "Consumer Staples",
+   "ticker": "PFE",
+   "company": "Pfizer Inc.",
+   "sector": "Health Care",
    "side": "loser",
    "watchlist": "sp500",
-   "chg_1d": -0.029741000877963053,
-   "price": 66.3075,
+   "chg_1d": -0.04899856938483549,
+   "price": 26.59,
    "tags": [
-    "Legal / regulatory"
+    "Guidance"
    ],
    "headlines": [
     {
-     "title": "How Higher Grocery Prices Sent Albertson\u2019s Stock to Fresh Lows",
-     "publisher": "Barrons.com",
-     "url": "https://www.barrons.com/articles/albertsons-stock-grocery-prices-problem-93d20acb?siteid=yhoof2&yptr=yahoo",
-     "time": "2026-12-15 21:47 UTC"
+     "title": "Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/16/eli-lilly-s-latest-clinical-win-is-surprisingly-good-news-for-pfizer/",
+     "time": "2026-12-16 19:25 UTC"
     },
     {
-     "title": "Albertsons shares fall as Wells Fargo downgrades grocery retailer",
-     "publisher": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/albertsons-shares-fall-wells-fargo-140356804.html",
-     "time": "2026-12-15 14:03 UTC"
+     "title": "Why Pfizer Stock Keeps Dropping",
+     "publisher": "Motley Fool",
+     "url": "https://www.fool.com/investing/2026/12/16/why-pfizer-stock-keeps-dropping/",
+     "time": "2026-12-16 18:46 UTC"
     },
     {
-     "title": "What Does Kroger Stock Still Have To Prove?",
-     "publisher": "Trefis",
-     "url": "https://www.trefis.com/stock/kr/articles/634959/what-does-kroger-stock-still-have-to-prove/2026-12-15",
-     "time": "2026-12-15 12:36 UTC"
+     "title": "Pfizer faces margin pressure as key drugs lose exclusivity, UBS says",
+     "publisher": "Proactive",
+     "url": "https://www.proactiveinvestors.com/companies/news/1103698/pfizer-faces-margin-pressure-as-key-drugs-lose-exclusivity-ubs-says-1103698.html",
+     "time": "2026-12-16 18:41 UTC"
     },
     {
-     "title": "Kroger under investigation by Labor Department",
-     "publisher": "Grocery Dive",
-     "url": "https://www.grocerydive.com/news/kroger-labor-department-investigation-perm-applications/877190/",
-     "time": "2026-12-14 16:23 UTC"
-    }
-   ],
-   "earnings": "2027-03-04"
-  },
-  {
-   "ticker": "APTV",
-   "company": "Aptiv PLC",
-   "sector": "Consumer Discretionary",
-   "side": "loser",
-   "watchlist": "sp500",
-   "chg_1d": -0.028851540616246507,
-   "price": 34.67,
-   "tags": [
-    "AI / semis"
-   ],
-   "headlines": [
-    {
-     "title": "Aptiv PLC (APTV) Dips More Than Broader Market: What You Should Know",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/aptiv-plc-aptv-dips-more-215004721.html",
-     "time": "2026-12-15 21:50 UTC"
-    },
-    {
-     "title": "APH is Overvalued at 20.38X P/E: Should You Still Buy the Stock?",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/aph-overvalued-20-38x-p-170500558.html",
-     "time": "2026-12-15 17:05 UTC"
-    },
-    {
-     "title": "Investors Heavily Search Aptiv PLC (APTV): Here is What You Need to Know",
-     "publisher": "Zacks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-aptiv-plc-130009868.html",
-     "time": "2026-12-15 13:00 UTC"
-    },
-    {
-     "title": "Memory Chips Will Add \u201c$300 to the Cost of a New Car,\u201d Mobility Global Says. Carmakers Now Compete With AI",
+     "title": "Pfizer Falls 3% as Goldman, Morgan Stanley Cut Targets to $24 After Soft 2027 Outlook",
      "publisher": "TIKR",
-     "url": "https://www.tikr.com/blog/memory-chips-will-add-300-to-the-cost-of-a-new-car-mobility-global-says-carmakers-now-compete-with-ai?ref=yahoofinance&tlnk=yf-261214-c7wfhm6f",
-     "time": "2026-12-14 14:20 UTC"
+     "url": "https://www.tikr.com/blog/pfizer-falls-3-as-goldman-morgan-stanley-cut-targets-to-24-after-soft-2027-outlook?ref=yahoofinance&tlnk=yf-261216-vjpjqm76",
+     "time": "2026-12-16 17:32 UTC"
     }
    ],
-   "earnings": "2027-02-01"
+   "earnings": "2027-02-02"
   },
   {
    "ticker": "INCY",
@@ -1099,13 +956,18 @@
    "sector": "Health Care",
    "side": "loser",
    "watchlist": "sp500",
-   "chg_1d": -0.02875425238943785,
-   "price": 119.91,
+   "chg_1d": -0.04827474485663363,
+   "price": 117.5,
    "tags": [
-    "Analyst call",
-    "Product / contract"
+    "Analyst call"
    ],
    "headlines": [
+    {
+     "title": "Incyte's Latarcibart Shows Sustained Bleeding Reduction in VWD, BofA Says",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/healthcare/articles/incyte-apos-latarcibart-shows-sustained-161125607.html",
+     "time": "2026-12-16 16:11 UTC"
+    },
     {
      "title": "Did Phase 1 Blood Cancer Data Just Shift Incyte (INCY) Investment Narrative?",
      "publisher": "Simply Wall St.",
@@ -1123,15 +985,112 @@
      "publisher": "Simply Wall St.",
      "url": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-could-13-undervalued-011115658.html",
      "time": "2026-12-16 01:11 UTC"
-    },
-    {
-     "title": "Incyte (INCY) Stock Could Be Overvalued After Fresh Trial Wins",
-     "publisher": "Simply Wall St.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/incyte-incy-stock-could-overvalued-231507363.html",
-     "time": "2026-12-15 23:15 UTC"
     }
    ],
    "earnings": "2027-02-09"
+  },
+  {
+   "ticker": "CHRW",
+   "company": "C.H. Robinson Worldwide, Inc.",
+   "sector": "Industrials",
+   "side": "loser",
+   "watchlist": "sp500",
+   "chg_1d": -0.04677667459096624,
+   "price": 136.33,
+   "tags": [],
+   "headlines": [
+    {
+     "title": "Estes Express Lines pilots renewable diesel at scale in Texas",
+     "publisher": "Trucking Dive",
+     "url": "https://www.truckingdive.com/news/estes-express-lines-pilots-renewable-diesel-at-scale-in-texas/876910/",
+     "time": "2026-12-16 14:43 UTC"
+    },
+    {
+     "title": "Can Freight Brokers Survive Another Nuclear Verdict?",
+     "publisher": "FreightWaves",
+     "url": "https://finance.yahoo.com/small-business/articles/freight-brokers-survive-another-nuclear-160129798.html",
+     "time": "2026-12-14 16:01 UTC"
+    }
+   ],
+   "earnings": "2027-01-27"
+  },
+  {
+   "ticker": "COIN",
+   "company": "Coinbase Global, Inc. Class A Common Stock",
+   "sector": "Financials",
+   "side": "loser",
+   "watchlist": "sp500",
+   "chg_1d": -0.04636181222938007,
+   "price": 90.3,
+   "tags": [
+    "AI / semis"
+   ],
+   "headlines": [
+    {
+     "title": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed?",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/16/a-bitcoin-wallet-from-2011-just-moved-1000-btc-how-much-has-its-value-changed/",
+     "time": "2026-12-17 01:29 UTC"
+    },
+    {
+     "title": "HOOD Stock Adds 1%: Robinhood Applies For National Banking Trust License",
+     "publisher": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-adds-1-robinhood-applies-for-national-banking-trust-license/cNdGFJqRacT",
+     "time": "2026-12-16 22:25 UTC"
+    },
+    {
+     "title": "Polymarket faces NYC subpoena threat after five-hour hearing on youth trading data",
+     "publisher": "Cryptonews",
+     "url": "https://cryptonews.com/news/nyc-council-prediction-market-hearing-polymarket-subpoena/",
+     "time": "2026-12-16 22:08 UTC"
+    },
+    {
+     "title": "TeraWulf Soars 9% as 168 MW AI Data Center Lands \u201cWithin the Timeframes and Cost Parameters\u201d",
+     "publisher": "TIKR",
+     "url": "https://www.tikr.com/blog/terawulf-soars-9-as-168-mw-ai-data-center-lands-within-the-timeframes-and-cost-parameters?ref=yahoofinance&tlnk=yf-261216-hmmrq9jm",
+     "time": "2026-12-16 21:16 UTC"
+    }
+   ],
+   "earnings": "2027-02-11"
+  },
+  {
+   "ticker": "EQT",
+   "company": "EQT CORP",
+   "sector": "Energy",
+   "side": "loser",
+   "watchlist": "sp500",
+   "chg_1d": -0.04606210158338475,
+   "price": 46.39,
+   "tags": [
+    "Macro / market"
+   ],
+   "headlines": [
+    {
+     "title": "EQT (EQT) Stock May Be Below Fair Value On Pipeline Permitting News",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/eqt-eqt-stock-may-below-160837428.html",
+     "time": "2026-12-16 16:08 UTC"
+    },
+    {
+     "title": "EQT (EQT) Stock Dropped, So What Is Driving Attention Now?",
+     "publisher": "Simply Wall St.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/eqt-eqt-stock-dropped-driving-151338028.html",
+     "time": "2026-12-16 15:13 UTC"
+    },
+    {
+     "title": "Sector Update: Energy Stocks Drop Late Afternoon",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-drop-afternoon-204554875.html",
+     "time": "2026-12-15 20:45 UTC"
+    },
+    {
+     "title": "Sector Update: Energy Stocks Fall Tuesday Afternoon",
+     "publisher": "MT Newswires",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-fall-tuesday-183907299.html",
+     "time": "2026-12-15 18:39 UTC"
+    }
+   ],
+   "earnings": "2027-02-23"
   }
  ]
 }
